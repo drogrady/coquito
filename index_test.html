@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <link rel="stylesheet" href="index.css">
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  <!-- Used for the  hamburger menu -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <title>Cresci's Cookies Home</title>
+
+
+
+  <style>
+    body {
+      background-color: #bea383;
+      color: #5a1d1c;
+    }
+
+    img {
+      display: block;
+      margin: auto;
+      width: 75%;
+    }
+
+    /* The Modal (background) */
+    .modal {
+      display: none;
+      /* Hidden by default */
+      position: fixed;
+      /* Stay in place */
+      z-index: 1;
+      /* Sit on top */
+      padding-top: 100px;
+      /* Location of the box */
+      left: 0;
+      top: 0;
+      width: 100%;
+      /* Full width */
+      height: 100%;
+      /* Full height */
+      overflow: auto;
+      /* Enable scroll if needed */
+      background-color: rgb(0, 0, 0);
+      /* Fallback color */
+      background-color: rgba(0, 0, 0, 0.4);
+      /* Black w/ opacity */
+    }
+
+    /* Modal Content */
+    .modal-content {
+      background-color: #fefefe;
+      margin: auto;
+      padding: 20px;
+      border: 1px solid #888;
+      width: 80%;
+    }
+
+    /* The Close Button */
+    .close {
+      color: #aaaaaa;
+      float: right;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .close:hover,
+    .close:focus {
+      color: #000;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    #myBtn {
+      color: rgb(188, 60, 14);
+      font-size: 40px;
+      display: flex;
+      /*align-items: center;
+    justify-content: center; */
+    }
+
+
+    @media screen and (max-width: 576px) {
+
+      #myBtn {
+        font-size: 20px;
+      }
+
+    }
+  </style>
+
+</head>
+
+
+<body>
+
+  <div class="topnav" id="myTopnav">
+
+    <a href="index.html" class="active">Home</a>
+    <a href="fresh.html">FreshDrops</a>
+    <a href="cookies.html">Cookies</a>
+    <a href="confections.html">Confections</a>
+    <a href="coquito.html">Coquito</a>
+    <a href="sharegoods.html">Share The Goods</a>
+    <a href="about.html">About</a>
+    <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+      <i class="fa fa-bars"></i>
+    </a>
+  </div>
+
+<!--
+  <script>
+    /* Toggle between adding and removing the "responsive" class to topnav when the user clicks on the icon */
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+  </script>-->
+
+
+  <img class = "main_logo" src="img/new_CCC_Logo.png">
+
+  <!-- Trigger/Open The Modal -->
+  
+  <!---
+    <div>
+      <br><br>
+      <button id="myBtn"> Click for Weekly Menu! (10/26/2025)</button>
+    </div>
+  -->
+
+  <!-- The Modal -->
+  <div id="myModal" class="modal">
+
+    <!-- Modal content -->
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <img src="img/Menu 1026.png" alt="weekly menu">
+    </div>
+
+  </div>
+
+  <h3>NYC Born & Baked</h3>
+
+
+
+  <div id="carouselExampleControls" class="carousel slide" data-ride="carousel" data-interval="3000">
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-interval="3000">
+        <img src="img/carousel/closeup1 - sm.png" class="d-block w-100" alt="cookies pic">
+      </div>
+      <div class="carousel-item" data-interval="3000">
+        <img src="img/carousel/closeup2-sm.png" class="d-block w-100" alt="cookies pic">
+      </div>
+
+    </div>
+    <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="sr-only">Next</span>
+    </a>
+  </div>
+
+   <section class="about-section">
+    <h3>Have Questions? Want to Place an Order?</h3>
+    <p>
+      <span>Instagram: <a href="https://www.instagram.com/cresciscookies/">@CrescisCookies</a></span>
+      <br>
+      <span>Facebook: <a href="https://www.facebook.com/CrescisCookies/">@CrescisCookies</a></span>
+      <br>
+      <span>Email:
+        <a href="mailto:cresciscookies@gmail.com">CrescisCookies@gmail.com</a>
+      </span>
+    </p>
+  </section>
+
+<script type="text/javascript" src="https://form.jotform.com/jsform/263638655029163"></script>
+
+  <!--
+  <div class="container">
+    <div class="row-flex">
+      <div class="flex-column-form">
+        <h3>
+         Have Questions? Want to Place an Order?
+        </h3>
+        <p>
+         <span>DM  <a href="https://www.instagram.com/coquito_confections/">coquito_confections</a> on Instagram </span> 
+          <br>
+         <span>DM   <a href = "https://www.facebook.com/CoquitoConfections/">Coquito & Confections </a>  on Facebook</span>
+         <br> 
+         <span>Email: 
+  <a href="mailto:CoquitoAndConfections@gmail.com">CoquitoAndConfections@gmail.com</a>
+</span>
+        </p>
+      </div>
+      
+        <div class="opening-time">
+          <h3>
+        Opening times
+          </h3>
+          <p>
+        <span>Monday—Thursday: 08:00 — 22:00</span> 
+        <span>Friday—Saturday: 09:00 — 23:00 </span>
+        <span>Sunday: 10:00 — 17:00</span>
+          </p>
+        </div>
+      
+      <div class="contact-adress">
+        <h3>
+          Contact
+        </h3>
+        <p>
+          <span>908 930 1874</span>
+          <span>Harlem, NY</span>
+        </p>
+      </div>
+      
+    </div>
+    </div>
+
+-->
+
+  <!-- Optional JavaScript -->
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+    integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+    integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+    crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+    integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+    crossorigin="anonymous"></script>
+
+
+  <script>
+    // Get the modal
+    var modal = document.getElementById("myModal");
+
+    // Get the button that opens the modal
+    var btn = document.getElementById("myBtn");
+
+    // Get the <span> element that closes the modal
+    var span = document.getElementsByClassName("close")[0];
+
+    // When the user clicks the button, open the modal 
+    btn.onclick = function () {
+      modal.style.display = "block";
+    }
+
+    // When the user clicks on <span> (x), close the modal
+    span.onclick = function () {
+      modal.style.display = "none";
+    }
+
+    // When the user clicks anywhere outside of the modal, close it
+    window.onclick = function (event) {
+      if (event.target == modal) {
+        modal.style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+
+</html>
